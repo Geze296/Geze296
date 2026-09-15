@@ -7,12 +7,9 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=geze296&show_icons=true&theme=dark&include_all_commits=true" height="180" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=geze296&layout=compact&theme=dark" height="180" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=geze296&theme=dark" height="180" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=geze296&layout=compact&theme=dark" height="180" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=geze296&show_icons=true&theme=dark&include_all_commits=true" height="180" />
 </p>
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
